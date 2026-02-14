@@ -1,0 +1,17 @@
+title {
+    color: darkred;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+h1 {
+    color:darkred;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: left;
+}
+p {
+    color: black;
+    font-style: oblique;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: justify;
+     
+}
